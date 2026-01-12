@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "HTLesson4/1.0.0": {
+        "runtime": {
+          "HTLesson4.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "HTLesson4/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
